@@ -1,1 +1,12 @@
-{"key": "dry_run", "package_id": "dry_run", "format": "carousel", "caption": "dry run", "urls": {"media": []}, "due_at": "2026-12-22T20:52:08.873789+00:00", "status": "scheduled"}
+{
+ "key": "dry_run",
+ "package_id": "dry_run",
+ "format": "carousel",
+ "caption": "dry run",
+ "urls": {
+  "media": []
+ },
+ "due_at": "2026-12-22T20:52:08.873789+00:00",
+ "status": "scheduled",
+ "armed_for": "2026-12-22T20:52:08.873789+00:00"
+}
