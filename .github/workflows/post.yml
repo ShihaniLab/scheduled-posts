@@ -1,0 +1,29 @@
+name: post
+# Publishes the post that is due. Each post gets its own timer (an environment with a wait time), so nothing runs while waiting.
+# Only started by the owner; never by pull requests.
+on:
+  workflow_dispatch:
+    inputs:
+      timer: {description: "Environment that holds this run back (empty: start now)", default: ""}
+      check: {description: "Only test the Instagram key (posts nothing)", type: boolean, default: true}
+permissions: {contents: write}
+jobs:
+  post:
+    environment: ${{ inputs.timer }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_BUSINESS_ACCOUNT_ID: ${{ vars.IG_BUSINESS_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/checkout@v4
+        with: {ref: queue, path: queue}
+      - if: inputs.check
+        run: python3 -m engine.cloud_publish queue --check
+      - if: ${{ !inputs.check }}
+        run: |
+          git -C queue config user.name "scheduled posts"
+          git -C queue config user.email "ShihaniLab@users.noreply.github.com"
+          python3 -m engine.cloud_publish queue --timed
