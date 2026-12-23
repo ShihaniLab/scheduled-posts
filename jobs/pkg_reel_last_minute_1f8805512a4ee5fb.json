@@ -6,20 +6,21 @@
  "caption": "Great service. Bad goodbye. Guess which one your customers remember?\n\nCustomer experience is not judged minute by minute. People tend to keep the strongest moment and the last one. So ten minutes waiting for the bill can spoil a perfect dinner.\n\nFix the goodbye first:\n1. Bring the bill fast.\n2. Call them by name.\n3. Walk them to the door.\n\nWhere this comes from: lab studies on pain (Kahneman and colleagues, 1993, Psychological Science) found that the ending shapes what people remember far more than the length does. Applying it to a restaurant, a shop, a salon or a clinic is our interpretation.\n\nWhat is the last thing your customers feel? Tell me in the comments.\n\n#consumerpsychology #marketingpsychology #shihanimarketer",
  "urls": {
   "media": [],
-  "video": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-a184a134/reel.mp4",
-  "cover": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-a184a134/cover.jpg"
+  "video": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-6c1dc93e/reel.mp4",
+  "cover": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-6c1dc93e/cover.jpg"
  },
- "due_at": "2026-12-23T19:00:00+00:00",
- "status": "needs_review",
- "attempts": 3,
+ "due_at": "2026-12-23T19:58:44+00:00",
+ "status": "scheduled",
+ "attempts": 0,
  "log": [
   "2026-12-23T19:00:31+00:00 posting",
   "2026-12-23T19:00:46+00:00 attempt 1 failed: container 18136002091876783 ERROR",
   "2026-12-23T19:05:48+00:00 posting",
   "2026-12-23T19:06:02+00:00 attempt 2 failed: container 18136002778876783 ERROR",
   "2026-12-23T19:11:04+00:00 posting",
-  "2026-12-23T19:11:18+00:00 attempt 3 failed: container 18136003087876783 ERROR"
+  "2026-12-23T19:11:18+00:00 attempt 3 failed: container 18136003087876783 ERROR",
+  "2026-12-23T19:58:44+00:00 smaller file (20.8 MB), founder: fix it and post it now"
  ],
- "armed_for": "2026-12-23T19:00:00+00:00",
- "started_at": "2026-12-23T19:11:03.641543+00:00"
+ "started_at": "2026-12-23T19:11:03.641543+00:00",
+ "armed_for": "2026-12-23T19:58:44+00:00"
 }
