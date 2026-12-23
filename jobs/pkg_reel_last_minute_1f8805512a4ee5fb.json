@@ -10,12 +10,13 @@
   "cover": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-a184a134/cover.jpg"
  },
  "due_at": "2026-12-23T19:00:00+00:00",
- "status": "failed",
- "attempts": 1,
+ "status": "publishing",
+ "attempts": 2,
  "log": [
   "2026-12-23T19:00:31+00:00 posting",
-  "2026-12-23T19:00:46+00:00 attempt 1 failed: container 18136002091876783 ERROR"
+  "2026-12-23T19:00:46+00:00 attempt 1 failed: container 18136002091876783 ERROR",
+  "2026-12-23T19:05:48+00:00 posting"
  ],
  "armed_for": "2026-12-23T19:00:00+00:00",
- "started_at": "2026-12-23T19:00:31.070647+00:00"
+ "started_at": "2026-12-23T19:05:47.721777+00:00"
 }
