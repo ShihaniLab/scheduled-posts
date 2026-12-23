@@ -16,7 +16,8 @@ from typing import Callable, Dict, List, Optional
 API = "https://graph.instagram.com"
 FB_API = "https://graph.facebook.com"
 VERSION = os.environ.get("IG_API_VERSION", "v23.0")
-REEL_METRICS = ["reach", "views", "saved", "shares", "comments", "likes", "total_interactions", "ig_reels_avg_watch_time"]
+REEL_METRICS = ["reach", "views", "saved", "shares", "comments", "likes", "total_interactions", "ig_reels_avg_watch_time",
+                "reels_skip_rate"]   # share of views that left in the first 3 seconds: the number that judges a hook
 POST_METRICS = ["reach", "views", "saved", "shares", "comments", "likes", "total_interactions", "profile_visits", "follows"]
 
 
@@ -70,11 +71,12 @@ class InstagramClient:
     def _wait(self, container: str, timeout_s: int = 600, every: int = 10) -> None:
         waited = 0
         while waited <= timeout_s:
-            st = self._call("GET", container, fields="status_code,status").get("status_code")
+            got = self._call("GET", container, fields="status_code,status")
+            st = got.get("status_code")
             if st == "FINISHED":
                 return
             if st in ("ERROR", "EXPIRED"):
-                raise InstagramError(f"container {container} {st}")
+                raise InstagramError(f"container {container} {st}: {got.get('status', '')}")
             self.sleep(every)
             waited += every
         raise InstagramError(f"container {container} not ready after {timeout_s}s")
@@ -102,11 +104,21 @@ class InstagramClient:
         return self._finish(parent)
 
     def publish_reel(self, video_url: str, caption: str, cover_url: Optional[str] = None) -> dict:
-        p = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
-        if cover_url:
-            p["cover_url"] = cover_url
-        c = self._call("POST", f"{self.uid}/media", **p)["id"]
-        self._wait(c, timeout_s=900)
+        """A video Instagram could not read is offered again under a fresh address for the same file: it holds on to a failed
+        fetch (2026-12-23, a 43 MB Reel was refused three times). Nothing is on the profile before _finish, so this never posts twice."""
+        for i in range(3):
+            new = f"?r={int(time.time())}" if i else ""
+            p = {"media_type": "REELS", "video_url": video_url + new, "caption": caption, "share_to_feed": "true"}
+            if cover_url:
+                p["cover_url"] = cover_url + new
+            c = self._call("POST", f"{self.uid}/media", **p)["id"]
+            try:
+                self._wait(c, timeout_s=900)
+                break
+            except InstagramError as e:
+                if " ERROR" not in str(e) or i == 2:
+                    raise
+                self.sleep((30, 90)[i])
         return self._finish(c)
 
     submitted = False   # True once the publish call itself was sent: from then on a failure may still mean "it is live"
@@ -122,7 +134,13 @@ class InstagramClient:
 
     # ---- insights ----
     def insights(self, media_id: str, reel: bool) -> Dict[str, float]:
-        res = self._call("GET", f"{media_id}/insights", metric=",".join(REEL_METRICS if reel else POST_METRICS))
+        want = REEL_METRICS if reel else POST_METRICS
+        try:
+            res = self._call("GET", f"{media_id}/insights", metric=",".join(want))
+        except InstagramError:
+            if "reels_skip_rate" not in want:
+                raise
+            res = self._call("GET", f"{media_id}/insights", metric=",".join(m for m in want if m != "reels_skip_rate"))   # not offered for every Reel
         return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in res["data"]}
 
 
