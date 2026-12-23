@@ -10,7 +10,7 @@
   "cover": "https://shihanisoufiane.com/media/pkg_reel_last_minute/1f8805512a4e-6c1dc93e/cover.jpg"
  },
  "due_at": "2026-12-23T19:58:44+00:00",
- "status": "publishing",
+ "status": "published",
  "attempts": 1,
  "log": [
   "2026-12-23T19:00:31+00:00 posting",
@@ -20,8 +20,12 @@
   "2026-12-23T19:11:04+00:00 posting",
   "2026-12-23T19:11:18+00:00 attempt 3 failed: container 18136003087876783 ERROR",
   "2026-12-23T19:58:44+00:00 smaller file (20.8 MB), founder: fix it and post it now",
-  "2026-12-23T19:59:19+00:00 posting"
+  "2026-12-23T19:59:19+00:00 posting",
+  "2026-12-23T20:00:48+00:00 posted"
  ],
  "started_at": "2026-12-23T19:59:18.137795+00:00",
- "armed_for": "2026-12-23T19:58:44+00:00"
+ "armed_for": "2026-12-23T19:58:44+00:00",
+ "media_id": "17891737377691497",
+ "permalink": "https://www.instagram.com/reel/DhTb6S2N6zW/",
+ "published_at": "2026-12-23T19:59:18.137795+00:00"
 }
