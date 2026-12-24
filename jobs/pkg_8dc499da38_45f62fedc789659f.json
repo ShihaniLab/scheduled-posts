@@ -18,11 +18,15 @@
   "cover": null
  },
  "due_at": "2026-12-24T19:00:00+00:00",
- "status": "publishing",
+ "status": "published",
  "attempts": 1,
  "log": [
-  "2026-12-24T19:00:48+00:00 posting"
+  "2026-12-24T19:00:48+00:00 posting",
+  "2026-12-24T19:02:28+00:00 posted"
  ],
  "armed_for": "2026-12-24T19:00:00+00:00",
- "started_at": "2026-12-24T19:00:47.750516+00:00"
+ "started_at": "2026-12-24T19:00:47.750516+00:00",
+ "media_id": "18114374399338887",
+ "permalink": "https://www.instagram.com/p/DhV6FxQHBvJ/",
+ "published_at": "2026-12-24T19:00:47.750516+00:00"
 }
