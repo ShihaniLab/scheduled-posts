@@ -20,5 +20,6 @@
  "due_at": "2026-12-25T09:00:00+00:00",
  "status": "scheduled",
  "attempts": 0,
- "log": []
+ "log": [],
+ "armed_for": "2026-12-25T09:00:00+00:00"
 }
