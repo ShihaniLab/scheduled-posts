@@ -10,8 +10,11 @@
   "cover": "https://shihanisoufiane.com/media/pkg_6e4e2c6e88/27636e9d38fe-453f8cc9/cover.jpg"
  },
  "due_at": "2026-12-24T13:00:00+00:00",
- "status": "scheduled",
- "attempts": 0,
- "log": [],
- "armed_for": "2026-12-24T13:00:00+00:00"
+ "status": "publishing",
+ "attempts": 1,
+ "log": [
+  "2026-12-24T13:00:42+00:00 posting"
+ ],
+ "armed_for": "2026-12-24T13:00:00+00:00",
+ "started_at": "2026-12-24T13:00:41.295390+00:00"
 }
