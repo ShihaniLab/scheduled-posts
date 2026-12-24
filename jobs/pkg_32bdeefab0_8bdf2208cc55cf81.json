@@ -10,11 +10,15 @@
   "cover": "https://shihanisoufiane.com/media/pkg_32bdeefab0/8bdf2208cc55-a5a520f9/cover.jpg"
  },
  "due_at": "2026-12-24T16:00:00+00:00",
- "status": "publishing",
+ "status": "published",
  "attempts": 1,
  "log": [
-  "2026-12-24T16:00:51+00:00 posting"
+  "2026-12-24T16:00:51+00:00 posting",
+  "2026-12-24T16:04:50+00:00 posted"
  ],
  "armed_for": "2026-12-24T16:00:00+00:00",
- "started_at": "2026-12-24T16:00:49.449829+00:00"
+ "started_at": "2026-12-24T16:00:49.449829+00:00",
+ "media_id": "18122453404815916",
+ "permalink": "https://www.instagram.com/reel/DhVlrP8v4W5/",
+ "published_at": "2026-12-24T16:00:49.449829+00:00"
 }
