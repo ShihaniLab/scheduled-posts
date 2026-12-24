@@ -1,0 +1,24 @@
+{
+ "key": "pkg_e3752cd93c:b73805381794a449",
+ "package_id": "pkg_e3752cd93c",
+ "title": "How long should your ad follow someone who looked once?",
+ "format": "carousel",
+ "caption": "How long should your ads keep showing the exact product someone viewed in your online store?\n\nThis is called retargeting: showing ads to people who already visited you. The very specific version, with the exact product they looked at, tends to be strongest just after the visit. Then it weakens quickly. So the timing matters as much as the product in the picture.\n\nThe evidence: Bleier and Eisenbeiss (2015, Marketing Science) ran field and lab experiments on retargeting. Highly personalized banners worked best when a shopper had just visited the online store, then lost effectiveness quickly as time passed.\n\nThe limit: the study tested banner ads for online stores, so the timing may differ for other ad formats or for service businesses. We also have no universal number of days to give you.\n\nTry this: split your ad results by time since the visit. Keep the exact-product ad for recent visitors. For older visitors, compare it with a broader ad showing the product category. That second step is our hypothesis, not a finding of the study, so let your own results decide.\n\nSave this for the next time you review your ads.\n\n#shihanimarketer #advertisingstrategy #paidads #creativestrategy",
+ "urls": {
+  "media": [
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_01.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_02.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_03.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_04.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_05.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_06.jpg",
+   "https://shihanisoufiane.com/media/pkg_e3752cd93c/b73805381794-00bbe5ed/slide_07.jpg"
+  ],
+  "video": null,
+  "cover": null
+ },
+ "due_at": "2026-12-25T09:00:00+00:00",
+ "status": "scheduled",
+ "attempts": 0,
+ "log": []
+}
